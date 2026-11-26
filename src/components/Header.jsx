@@ -1,16 +1,14 @@
 import React from "react";
+import Header from "./components/Header";
+import PlantPage from "./components/PlantPage";
 
-function Header() {
+function App() {
   return (
-    <header>
-      <h1>
-        Plantsy
-        <span className="logo" role="img">
-          🌱
-        </span>
-      </h1>
-    </header>
+    <div className="app">
+      <Header />
+      <PlantPage />
+    </div>
   );
 }
 
-export default Header;
+export default App;
